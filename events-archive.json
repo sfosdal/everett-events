@@ -5329,6 +5329,73 @@
     "checked": "2026-11-23T00:57:23.240Z",
     "from": 32.08
    }
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Enameling on Copper",
+   "date": "2026-11-28",
+   "time": "10:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/brmfjpzlnea64h6ktpt36gw5twayeg"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Saturday D&D Group (Evergreen Branch)",
+   "date": "2026-11-28",
+   "time": "12:30:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8312"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "SnoCo Movie Club @ EPLS (Evergreen Branch)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=7693"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Snohomish Tree Lighting",
+   "date": "2026-11-28",
+   "time": "15:00:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/5328"
+  },
+  {
+   "venue": "Historic Downtown Snohomish",
+   "title": "Snohomish Tree Lighting",
+   "date": "2026-11-28",
+   "time": "15:00:00",
+   "url": ""
+  },
+  {
+   "venue": "Tulalip Resort Casino",
+   "title": "Supreme Showdown 12",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/supreme-showdown-12-tulalip-washington-11-28-2026/event/0F006528B561A8CF",
+   "age21": true,
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:20:27.468Z",
+    "from": 187.22
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Lucky Dime",
+   "title": "Live Bands & Poetry at Lucky Dime",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/live-bands-poetry-at-lucky-dime",
+   "type": "bar"
+  },
+  {
+   "venue": "Elsewhere in Everett",
+   "title": "Coyote Creek Band live at The Ten-01",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/coyote-creek-band-live-at-the-ten-01",
+   "type": "concert"
   }
  ]
 }
