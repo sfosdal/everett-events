@@ -5396,6 +5396,72 @@
    "time": "20:00:00",
    "url": "https://www.lateshifteverett.com/eventscalendar/coyote-creek-band-live-at-the-ten-01",
    "type": "concert"
+  },
+  {
+   "venue": "Historic Downtown Snohomish",
+   "title": "Santa in the Shops",
+   "date": "2026-11-29",
+   "time": "12:00:00",
+   "url": ""
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Make It Now: Ornaments",
+   "date": "2026-11-29",
+   "time": "12:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/gk34dpflwfherha55c87x98ypgww99"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Botanical Gel Printing: Christmas Trees",
+   "date": "2026-11-29",
+   "time": "12:30:00",
+   "url": "https://www.schack.org/classes-workshops-events/botanical-gel-printing-christmas-trees-1"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Flameworking: Making Snowman Ornaments",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/flameworking-making-snowman-ornaments-2"
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Cocktail Class",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "url": "https://www.exploretock.com/the-muse-whiskey-coffee-everett/event/628635/cocktail-class-102",
+   "end": "18:00",
+   "type": "bar"
+  },
+  {
+   "venue": "City of Everett",
+   "title": "Everett Philharmonic Concert: A Tale to Tell!",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://www.everettwa.gov/Calendar.aspx?EID=7822"
+  },
+  {
+   "venue": "Port of Everett",
+   "title": "Argosy Christmas Ships at Port of Everett",
+   "date": "2026-11-29",
+   "time": "16:00:00",
+   "url": "https://www.portofeverett.com/calendar.php"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "How to Paint Flowers Like an Impressionist",
+   "date": "2026-11-29",
+   "time": "18:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/how-to-paint-flowers-like-an-impressionist-2"
+  },
+  {
+   "venue": "Elsewhere in Everett",
+   "title": "Local Talent Sundays at The Ten-01",
+   "date": "2026-11-29",
+   "time": "18:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/local-talent-sundays-at-the-ten-01-5ht6j-5k5xp",
+   "type": "concert"
   }
  ]
 }
