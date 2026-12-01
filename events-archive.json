@@ -1655,6 +1655,22 @@
   },
   {
    "venue": "Everett Community College",
+   "title": "Everett CC Trojans vs Olympic (Baseball)",
+   "date": "2026-09-13",
+   "time": "12:00:00",
+   "url": "https://nwacsports.com",
+   "type": "sports"
+  },
+  {
+   "venue": "Everett Community College",
+   "title": "Everett CC Trojans vs Olympic (Baseball)",
+   "date": "2026-09-13",
+   "time": "15:00:00",
+   "url": "https://nwacsports.com",
+   "type": "sports"
+  },
+  {
+   "venue": "Everett Community College",
    "title": "Everett CC Trojans vs Pierce (Women's Volleyball)",
    "date": "2026-09-16",
    "time": "19:00:00",
@@ -5462,6 +5478,58 @@
    "time": "18:00:00",
    "url": "https://www.lateshifteverett.com/eventscalendar/local-talent-sundays-at-the-ten-01-5ht6j-5k5xp",
    "type": "concert"
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Shut Up and Write!",
+   "date": "2026-11-30",
+   "time": "10:00",
+   "url": "https://www.meetup.com/shutupandwritesnohomishcounty/events/305349093/",
+   "end": "11:30",
+   "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Mobile Blood Drive - Bloodworks Northwest (Mukilteo)",
+   "date": "2026-11-30",
+   "time": "10:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6954654c94297d3600a26396"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Little Science Lab with Imagine Children's Museum (Lynnwood)",
+   "date": "2026-11-30",
+   "time": "14:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aa44962101eb7003f2f5773"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Little Science Lab with Imagine Children's Museum (Lynnwood)",
+   "date": "2026-11-30",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aa44962101eb7003f2f5774"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Community Kitchen Dinner",
+   "date": "2026-11-30",
+   "time": "16:30:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4922"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Cornhole",
+   "date": "2026-11-30",
+   "time": "17:30:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/cornhole-zjyaf-ll8nm-8xmyb-k4f4c-mraxf-ftgft-4r9gl",
+   "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Family Storytime with Miss Morgan (Mukilteo)",
+   "date": "2026-11-30",
+   "time": "18:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a5654d571ef1362005226b5"
   }
  ]
 }
