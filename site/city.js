@@ -193,9 +193,7 @@
       alias: /lucky dime/i,
     },
     // --- 2026-10-11, "do everything under 20m": the rest of Everett and the
-    //     towns a short drive away. The libraries, the Schack's classes and
-    //     the Scuttlebutt's weekly nights are default-off (they would crowd
-    //     the list the way the bars' nights would). ---
+    //     towns a short drive away. ---
     'Schack Art Center': {
       geo: [47.97861, -122.20967],
       type: 'community',
@@ -330,11 +328,10 @@
     },
   };
 
-  // The usual view: every room on, Lucky Dime's weekly nights off (they
-  // would crowd the list the way the SIFF showings did in Lower Queen Anne).
   var DEFAULT_ON = ['Angel of the Winds Arena', 'Funko Field', 'APEX Everett', 'El Sid', 'Port of Everett', 'Village Theatre', 'Everett Community College', 'Elsewhere in Everett',
-    'City of Everett', 'Historic Everett Theatre', 'Tulalip Resort Casino', 'Edmonds Center for the Arts', 'City of Marysville', 'City of Mukilteo', 'City of Snohomish', 'Historic Downtown Snohomish', 'City of Mill Creek']; // the 2026-10-11 round
-  var DEFAULT_OFF = ['Lucky Dime', 'Schack Art Center', 'Everett Public Library', 'Sno-Isle Libraries', 'Scuttlebutt Brewing']; // the libraries' daily programs, the Schack's class sessions and the brewery's weekly nights are there for whoever wants them (2026-10-11)
+    'City of Everett', 'Historic Everett Theatre', 'Tulalip Resort Casino', 'Edmonds Center for the Arts', 'City of Marysville', 'City of Mukilteo', 'City of Snohomish', 'Historic Downtown Snohomish', 'City of Mill Creek',
+    'Lucky Dime', 'Schack Art Center', 'Everett Public Library', 'Sno-Isle Libraries', 'Scuttlebutt Brewing'];
+  var DEFAULT_OFF = [];
   // the first default-off venue saved prefs had to be told about (prefs
   // record `known` from the first build of this site)
   var PREFS_KNOWN_FROM = 'El Sid';
@@ -375,7 +372,7 @@
   // The words the page uses for the place
   var WORDS = {
     teamCity: 'Everett', // the board drops it from the clubs' names ("Everett Silvertips" → Silvertips)
-    presetDefault: 'Every venue in town — the arena, Funko Field, APEX, the waterfront — every team and type; Lucky Dime’s weekly nights off',
+    presetDefault: 'Every venue in town — the arena, Funko Field, APEX, the waterfront — every team and type',
     presetNeighborhood: 'Just Everett',
     presetBig: 'Only the places that hold 2,000 or more — the arena and the ballpark',
     phrases: { all: 'Showing everything.', none: 'Showing nothing yet — open Filter and pick some venues.', neighborhood: 'Showing the neighborhood only.', big: 'Showing the big venues only — the arena and the ballpark.' },
