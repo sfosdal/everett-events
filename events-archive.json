@@ -5829,6 +5829,96 @@
    "time": "20:00:00",
    "url": "https://www.lateshifteverett.com/eventscalendar/9z35nk7kwt4rews-4mtkc-pgxcz-btfst-w5epk-wlbr3-dwwhy-f8adt-yzbb9-k3mp7-e6c3c-kbgdt-bbnc6-frnfn-2t67d-mspe6-f5ssj-zrwya-8lp9f-tsgze-gn2rt-96e6x-9lccg-3tkeh-ty9lh",
    "type": "bar"
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Shut Up and Write!",
+   "date": "2026-12-04",
+   "time": "10:00",
+   "url": "https://www.meetup.com/shutupandwritesnohomishcounty/events/305349093/",
+   "end": "11:30",
+   "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Teen Friday Hangout (Mukilteo)",
+   "date": "2026-12-04",
+   "time": "13:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a5ff17b7d824676437cb8cf"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "LEGO® in the Library (Mill Creek)",
+   "date": "2026-12-04",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/69ebfcd2fca21471b7f041a1"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Teen Time Marble Paper Cards (Edmonds)",
+   "date": "2026-12-04",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ae0f14e29c3d6003332c6aa"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Lego® Engineers (Evergreen Branch)",
+   "date": "2026-12-04",
+   "time": "15:30:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8271"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Fantastic Fridays (Snohomish)",
+   "date": "2026-12-04",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aac43f1f9ed2e00385177d1"
+  },
+  {
+   "venue": "City of Everett",
+   "title": "Wintertide Holiday Concert",
+   "date": "2026-12-04",
+   "time": "17:00:00",
+   "url": "https://www.everettwa.gov/Calendar.aspx?EID=7835"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Family Night",
+   "date": "2026-12-04",
+   "time": "17:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/kdp97aczjd0ggd9mtcjyuytd6bqp6d"
+  },
+  {
+   "venue": "Everett Community College",
+   "title": "Everett CC Trojans vs Clackamas (Women's Basketball)",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://nwacsports.com/sports/wbkb/2026-27/boxscores/20261204_k8re.xml",
+   "type": "sports"
+  },
+  {
+   "venue": "Elsewhere in Everett",
+   "title": "R&B Nights at Fusion Bar + Grill",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/rb-nights-at-fusion-bar-grill",
+   "type": "concert"
+  },
+  {
+   "venue": "Lucky Dime",
+   "title": "Live Music at Lucky Dime",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/live-music-at-lucky-dime-4",
+   "type": "bar"
+  },
+  {
+   "venue": "Angel of the Winds Arena",
+   "title": "Cirque Musica Holiday Wonderland",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/cirque-musica-holiday-wonderland-everett-washington-12-04-2026/event/0F0064E9C16BA5CA",
+   "type": "arts"
   }
  ]
 }
