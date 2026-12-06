@@ -5919,6 +5919,121 @@
    "time": "19:30:00",
    "url": "https://www.ticketmaster.com/cirque-musica-holiday-wonderland-everett-washington-12-04-2026/event/0F0064E9C16BA5CA",
    "type": "arts"
+  },
+  {
+   "venue": "Port of Everett",
+   "title": "Holiday on the Bay",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.portofeverett.com/calendar.php"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Stone to Silver: A Lapidary & Silversmithing Workshop",
+   "date": "2026-12-05",
+   "time": "10:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/stone-to-silver-a-lapidary-silversmithing-workshop"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Creating Critters: An Intro to Flameworking",
+   "date": "2026-12-05",
+   "time": "11:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/creating-critters-an-intro-to-flameworking"
+  },
+  {
+   "venue": "City of Mill Creek",
+   "title": "Holidays on Main",
+   "date": "2026-12-05",
+   "time": "12:00:00",
+   "url": "https://millcreekwa.gov/events/holidays-main"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Saturday D&D Group (Evergreen Branch)",
+   "date": "2026-12-05",
+   "time": "12:30:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8313"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Evergreen Branch Book Club: \"Small Things Like These\"",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=7976"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Ukrainian Bandura Music by Valentyn Lysenko (Lynnwood)",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a9b0409d94765189bb99905"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Free Diy Gift Wrapping / Envuelve Tu mismo Tus Regalos (Mariner)",
+   "date": "2026-12-05",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a1de77546d5f64f7dcd9c82"
+  },
+  {
+   "venue": "Everett Community College",
+   "title": "Everett CC Trojans vs Spokane (Women's Basketball)",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://nwacsports.com/sports/wbkb/2026-27/boxscores/20261205_43ux.xml",
+   "type": "sports"
+  },
+  {
+   "venue": "City of Marysville",
+   "title": "Merrysville for the Holidays",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.marysvillewa.gov/Calendar.aspx?EID=3043"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Bingo Bash - Snohomish Senior Center",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4590"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Line Dancing",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/event-two-w7zrh-s4xbg-nypkl-ktbcg-f47b6-btheg-hkgeh-r223h-hrtxb-c5hls-e3w7c",
+   "type": "bar"
+  },
+  {
+   "venue": "Angel of the Winds Arena",
+   "title": "Everett Silvertips vs. Kelowna Rockets",
+   "date": "2026-12-05",
+   "time": "18:05:00",
+   "url": "https://www.ticketmaster.com/everett-silvertips-vs-kelowna-rockets-everett-washington-12-05-2026/event/0F0064F6A4DCB3F7",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:17:15.421Z",
+    "from": 33.13
+   }
+  },
+  {
+   "venue": "APEX Everett",
+   "title": "Lewd & Crued & Made In Iron",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lewd-crued-made-in-iron-everett-washington-12-05-2026/event/0F00653E7ABC35A9",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:17:35.662Z",
+    "from": 21
+   }
   }
  ]
 }
