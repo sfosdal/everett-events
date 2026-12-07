@@ -6034,6 +6034,94 @@
     "checked": "2026-12-02T01:17:35.662Z",
     "from": 21
    }
+  },
+  {
+   "venue": "Port of Everett",
+   "title": "Holiday on the Bay 5K",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.portofeverett.com/calendar.php"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Cold Wax Fabstracts",
+   "date": "2026-12-06",
+   "time": "11:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/cold-wax-fabstracts"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Lapidary Open Studio",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/ogqu7bmt4f6uhy77niebenl6nu1nuj"
+  },
+  {
+   "venue": "City of Marysville",
+   "title": "Elvis Holiday - Live with Danny Vernon",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.marysvillewa.gov/Calendar.aspx?EID=3031"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Marble Making",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/marble-making"
+  },
+  {
+   "venue": "City of Everett",
+   "title": "Soundscapes: Evergreen \\u2013 Everett Chorale and Guest Instrumentalists",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.everettwa.gov/Calendar.aspx?EID=7820"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Queer Book Group: \"Scorched Grace\" by Margot Douaihy (Mill Creek)",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/693b2c731e64afd01e4e9332"
+  },
+  {
+   "venue": "Everett Community College",
+   "title": "Everett CC Trojans vs Chemeketa (Women's Basketball)",
+   "date": "2026-12-06",
+   "time": "15:30:00",
+   "url": "https://nwacsports.com/sports/wbkb/2026-27/boxscores/20261206_yotf.xml",
+   "type": "sports"
+  },
+  {
+   "venue": "Angel of the Winds Arena",
+   "title": "Everett Silvertips vs. Tri-City Americans",
+   "date": "2026-12-06",
+   "time": "16:05:00",
+   "url": "https://www.ticketmaster.com/everett-silvertips-vs-tricity-americans-everett-washington-12-06-2026/event/0F0064F6A4DEB408",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T23:34:05.145Z",
+    "from": 21
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Cornhole",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/cornhole-zjyaf-ll8nm-8xmyb-k4f4c-mraxf-ftgft-4r9gl-2phah",
+   "type": "bar"
+  },
+  {
+   "venue": "Elsewhere in Everett",
+   "title": "Local Talent Sundays at The Ten-01",
+   "date": "2026-12-06",
+   "time": "18:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/local-talent-sundays-at-the-ten-01-5ht6j-xakww",
+   "type": "concert"
   }
  ]
 }
