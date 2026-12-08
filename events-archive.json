@@ -6122,6 +6122,51 @@
    "time": "18:00:00",
    "url": "https://www.lateshifteverett.com/eventscalendar/local-talent-sundays-at-the-ten-01-5ht6j-xakww",
    "type": "concert"
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Shut Up and Write!",
+   "date": "2026-12-07",
+   "time": "10:00",
+   "url": "https://www.meetup.com/shutupandwritesnohomishcounty/events/305349093/",
+   "end": "11:30",
+   "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Little Science Lab with Imagine Children's Museum (Lynnwood)",
+   "date": "2026-12-07",
+   "time": "14:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aa44962101eb7003f2f5775"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Little Science Lab with Imagine Children's Museum (Lynnwood)",
+   "date": "2026-12-07",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aa44962101eb7003f2f5776"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Community Kitchen Dinner",
+   "date": "2026-12-07",
+   "time": "16:30:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4924"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Family Storytime with Miss Morgan (Mukilteo)",
+   "date": "2026-12-07",
+   "time": "18:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a5654d571ef1362005226b6"
+  },
+  {
+   "venue": "El Sid",
+   "title": "Blues Night at El Sid",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/84yd8bbxxkbm754-3z2r7-dl9by-64ebm-r88e7-4ddxt-wzzjc-y7dr5-zj4zh-mdabh-f6np6-alcxh",
+   "type": "bar"
   }
  ]
 }
