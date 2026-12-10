@@ -6203,6 +6203,108 @@
    "time": "19:00:00",
    "url": "https://www.scuttlebuttbrewing.com/events/event-one-rg2bh-mx2wm-3ea3j-zjdap-kysyj-se2pj-csc3j-9hykn-6chwt-g9h56-hzzkg-ek48h-zy5lm-kfx7y-j5bsd-styb6",
    "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Talk Time for English Language Learners (Lynnwood)",
+   "date": "2026-12-09",
+   "time": "14:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a299380476ff059009e6ccd"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Narcan® Giveaway (Naloxone) with HOST (Mariner)",
+   "date": "2026-12-09",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a74d27074e3b8b75db81114"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Tails and Tales (Mukilteo)",
+   "date": "2026-12-09",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a5ff1fe0ed7b4521ed6be44"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Tween & Teen Gaming (Mariner)",
+   "date": "2026-12-09",
+   "time": "16:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a4c0bb6ed35742f0000b95c"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Talk Time for English Language Learners (Marysville)",
+   "date": "2026-12-09",
+   "time": "17:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a31a8691e67cd9cb33a58ad"
+  },
+  {
+   "venue": "City of Marysville",
+   "title": "Cascade Elementary Safe Routes to School Open House",
+   "date": "2026-12-09",
+   "time": "17:30:00",
+   "url": "https://www.marysvillewa.gov/Calendar.aspx?EID=3050"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Beginning English Language Classes / Clases de inglés para principiantes (Lynnwood)",
+   "date": "2026-12-09",
+   "time": "18:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a99ad4029a7dd0d6748d004"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Family Storytime with Mitra (Mill Creek)",
+   "date": "2026-12-09",
+   "time": "18:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6acfeead035faf0033dcaced"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Bonsai BAR",
+   "date": "2026-12-09",
+   "time": "18:30:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/bonsai-hwg7d-fhed5-hcen7",
+   "type": "bar"
+  },
+  {
+   "venue": "El Sid",
+   "title": "EMI Presents: Open Mic Night",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/rknapnedtdg3xxx-aab3e-zlae7-ta84b-apx7j-569cm-e2ysx-fd5rj-9lbfn",
+   "type": "bar"
+  },
+  {
+   "venue": "Lucky Dime",
+   "title": "Jam Night Deluxe at Lucky Dime",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/jam-night-deluxe-at-lucky-dime-hpk92-6gthx-p3tal-x5nb7-4bhwj-5hs5b-d4j4m-wx3de-en5h8-8gjjl-kpx6b-htcfr",
+   "type": "bar"
+  },
+  {
+   "venue": "Angel of the Winds Arena",
+   "title": "Mannheim Steamroller Christmas",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/mannheim-steamroller-christmas-everett-washington-12-09-2026/event/0F0064D8B80CD09E",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:47:39.179Z",
+    "from": 56.78
+   }
+  },
+  {
+   "venue": "Elsewhere in Everett",
+   "title": "Karaoke Night at The Ten-01",
+   "date": "2026-12-09",
+   "time": "21:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/nbw8njx68bl5l89-d3g5c-284bz-gzzdz-zwgx4-xlcel-hdc37-swkme-ez6bk-hyrth-7wg7h-ksmsj-6tckf-kcyla-g4xnr-khmmd-gxcfc-3g3nj-2ns4f",
+   "type": "concert"
   }
  ]
 }
