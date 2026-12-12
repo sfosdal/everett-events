@@ -6443,6 +6443,80 @@
    "time": "20:00:00",
    "url": "https://www.lateshifteverett.com/eventscalendar/9z35nk7kwt4rews-4mtkc-pgxcz-btfst-w5epk-wlbr3-dwwhy-f8adt-yzbb9-k3mp7-e6c3c-kbgdt-bbnc6-frnfn-2t67d-mspe6-f5ssj-zrwya-8lp9f-tsgze-gn2rt-96e6x-9lccg-3tkeh-ty9lh-hhj3y",
    "type": "bar"
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Shut Up and Write!",
+   "date": "2026-12-11",
+   "time": "10:00",
+   "url": "https://www.meetup.com/shutupandwritesnohomishcounty/events/305349093/",
+   "end": "11:30",
+   "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Teen Friday Hangout (Mukilteo)",
+   "date": "2026-12-11",
+   "time": "13:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a5ff17b7d824676437cb8d0"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Winterfest in Historic Downtown Snohomish",
+   "date": "2026-12-11",
+   "time": "14:00:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/5332"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Teen Craft Drop-In: Calendars & Journals (Mill Creek)",
+   "date": "2026-12-11",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a809d72b2047800299310a0"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Fantastic Fridays (Snohomish)",
+   "date": "2026-12-11",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aac43f1f9ed2e00385177d2"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Madhubani Paper Art (Marysville)",
+   "date": "2026-12-11",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a959c7b60ccaf01c022489f"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Lost The Plot Books & Flash Tattoos",
+   "date": "2026-12-11",
+   "time": "17:00:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/lost-the-plot-books-flash-tattoos-tcxgh-p6gdg-amfc6",
+   "type": "bar"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "All Ages Karaoke Night at Helios Ballroom",
+   "date": "2026-12-11",
+   "time": "18:30:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4712"
+  },
+  {
+   "venue": "Angel of the Winds Arena",
+   "title": "Everett Silvertips vs. Spokane Chiefs",
+   "date": "2026-12-11",
+   "time": "19:05:00",
+   "url": "https://www.ticketmaster.com/everett-silvertips-vs-spokane-chiefs-everett-washington-12-11-2026/event/0F0064F6A4E0B411",
+   "type": "sports",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:37:37.106Z",
+    "from": 21
+   },
+   "soldOut": true
   }
  ]
 }
