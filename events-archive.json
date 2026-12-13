@@ -6517,6 +6517,92 @@
     "from": 21
    },
    "soldOut": true
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Stone to Silver: A Lapidary & Silversmithing Workshop",
+   "date": "2026-12-12",
+   "time": "10:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/stone-to-silver-a-lapidary-silversmithing-workshop-1"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Make It Now: Ornaments",
+   "date": "2026-12-12",
+   "time": "11:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/wm563867xxewxz5tbbb35dcaedgjm8"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Flameworking Holiday Miniatures",
+   "date": "2026-12-12",
+   "time": "11:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/flameworking-holiday-miniatures"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Fire & Ice | Andy's Fish House",
+   "date": "2026-12-12",
+   "time": "12:00:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/5329"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Saturday D&D Group (Evergreen Branch)",
+   "date": "2026-12-12",
+   "time": "12:30:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8314"
+  },
+  {
+   "venue": "City of Everett",
+   "title": "Saturday D&D Group",
+   "date": "2026-12-12",
+   "time": "12:30:00",
+   "url": "https://www.everettwa.gov/Calendar.aspx?EID=7828"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Reading with Rover (Snohomish)",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ab15aec8cf597003f956100"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Indian Traditional Arts on Functional Wooden Pieces (Lynnwood)",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ac7e3dda85a2c00337e18ef"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Introduction to Drawing Manga (Snohomish)",
+   "date": "2026-12-12",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ad40264f34d34366b3d4f7c"
+  },
+  {
+   "venue": "Historic Downtown Snohomish",
+   "title": "Snohomish Wine Walk | Dec. 12, 2026",
+   "date": "2026-12-12",
+   "time": "16:00:00",
+   "url": ""
+  },
+  {
+   "venue": "APEX Everett",
+   "title": "Yule Melt: A Summer Meltdown Holiday Reunion",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://www.everettmusicinitiative.com/shows/yulemelt2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Line Dancing",
+   "date": "2026-12-12",
+   "time": "18:00:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/event-two-w7zrh-s4xbg-nypkl-ktbcg-f47b6-btheg-hkgeh-r223h-hrtxb-c5hls-e3w7c-24cam",
+   "type": "bar"
   }
  ]
 }
