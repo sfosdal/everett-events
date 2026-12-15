@@ -6660,6 +6660,93 @@
     "from": 23
    },
    "soldOut": true
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Shut Up and Write!",
+   "date": "2026-12-14",
+   "time": "10:00",
+   "url": "https://www.meetup.com/shutupandwritesnohomishcounty/events/305349093/",
+   "end": "11:30",
+   "type": "bar"
+  },
+  {
+   "venue": "Port of Everett",
+   "title": "Holiday Hooves: 12 Days of Reindeer",
+   "date": "2026-12-14",
+   "time": "13:00:00",
+   "url": "https://www.portofeverett.com/calendar.php"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Coping with Holiday Grief (Mill Creek)",
+   "date": "2026-12-14",
+   "time": "13:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/69ea8f2bdefec6489cbfd673"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Little Science Lab with Imagine Children's Museum (Lynnwood)",
+   "date": "2026-12-14",
+   "time": "14:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aa44962101eb7003f2f5777"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Little Science Lab with Imagine Children's Museum (Lynnwood)",
+   "date": "2026-12-14",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aa44962101eb7003f2f5778"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Act to Save a Life: Antidote, CPR, and Tourniquet (Marysville)",
+   "date": "2026-12-14",
+   "time": "16:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ac5212a035faf0033dab746"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Community Kitchen Dinner",
+   "date": "2026-12-14",
+   "time": "16:30:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4926"
+  },
+  {
+   "venue": "City of Marysville",
+   "title": "Utility Plans Open House",
+   "date": "2026-12-14",
+   "time": "17:30:00",
+   "url": "https://www.marysvillewa.gov/Calendar.aspx?EID=3051"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Cornhole",
+   "date": "2026-12-14",
+   "time": "17:30:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/cornhole-zjyaf-ll8nm-8xmyb-k4f4c-mraxf-ftgft-4r9gl-2phah-cp6dt",
+   "type": "bar"
+  },
+  {
+   "venue": "City of Everett",
+   "title": "Christmas Multicultural Traditions and Toy Drive",
+   "date": "2026-12-14",
+   "time": "18:00:00",
+   "url": "https://www.everettwa.gov/Calendar.aspx?EID=7819"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Family Storytime with Miss Morgan (Mukilteo)",
+   "date": "2026-12-14",
+   "time": "18:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a5654d571ef1362005226b7"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Lynnwood Library Book Group - \"The Booklover's Library\" by Madeline Martin (Lynnwood)",
+   "date": "2026-12-14",
+   "time": "18:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/693db3766724c63d00e6ce13"
   }
  ]
 }
