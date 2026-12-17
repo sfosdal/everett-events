@@ -135,6 +135,7 @@
     'APEX Everett': {
       geo: [47.98205, -122.20826],
       capacity: 700,
+      crowds: true,
       type: 'concert',
       cssVar: '--v-apex',
       color: '#b58cf2',
@@ -425,6 +426,7 @@
       { kind: 'boldtype', label: 'Stranger Tickets', url: 'https://www.strangertickets.com', city: '', rooms: /\bEverett, WA\b/i, type: 'concert', drop: /season (?:tickets?|pass(?:es)?)|gift card/i },
     ],
     groundsVenue: 'Elsewhere in Everett', // a venue with no row of its own folds here (aliases are tried first)
+    defaultPreset: 'all',
     codeLength: CODE_LENGTH,
     registry: REGISTRY,
     words: WORDS,
