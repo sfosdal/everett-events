@@ -6898,6 +6898,136 @@
     "from": 21
    },
    "soldOut": true
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Thursday Movie Nights",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.exploretock.com/the-muse-whiskey-coffee-everett",
+   "type": "bar"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Narcan® Giveaway (Naloxone) with HOST (Lynnwood)",
+   "date": "2026-12-17",
+   "time": "10:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a92156db204780029965d42"
+  },
+  {
+   "venue": "Port of Everett",
+   "title": "Holiday Hooves: 12 Days of Reindeer",
+   "date": "2026-12-17",
+   "time": "13:00:00",
+   "url": "https://www.portofeverett.com/calendar.php"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Talk Time: Practice Speaking English (Evergreen Branch)",
+   "date": "2026-12-17",
+   "time": "13:00:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=7794"
+  },
+  {
+   "venue": "City of Everett",
+   "title": "FREE Community Access Night at Imagine Children\\u2019s Museum",
+   "date": "2026-12-17",
+   "time": "15:00:00",
+   "url": "https://www.everettwa.gov/Calendar.aspx?EID=7787"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Crochet and Knit Club (Evergreen Branch)",
+   "date": "2026-12-17",
+   "time": "15:30:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8048"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Friendship Bracelets (Marysville)",
+   "date": "2026-12-17",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6acd134cfee2d21deb22c4a5"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "Community Kitchen Dinner",
+   "date": "2026-12-17",
+   "time": "16:30:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/4927"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Thursday Evening Writing Group (Main Library)",
+   "date": "2026-12-17",
+   "time": "17:00:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8322"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Teen Night: Printmaking",
+   "date": "2026-12-17",
+   "time": "17:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/teen-night-printmaking"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Talk Time for English Language Learners (Mariner)",
+   "date": "2026-12-17",
+   "time": "17:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/692f22c351da852800c47538"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Homework Help (Lynnwood)",
+   "date": "2026-12-17",
+   "time": "17:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a42f5ad48c98c3600a3478d"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "CANCELLED - Good Death / Good Life Café (Evergreen Branch)",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8179"
+  },
+  {
+   "venue": "City of Everett",
+   "title": "Good Death / Good Life Café",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.everettwa.gov/Calendar.aspx?EID=7831"
+  },
+  {
+   "venue": "Everett Community College",
+   "title": "Everett CC Trojans vs Christian Faith (Men's Basketball)",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://nwacsports.com/sports/mbkb/2026-27/boxscores/20261217_py67.xml",
+   "type": "sports"
+  },
+  {
+   "venue": "Tulalip Resort Casino",
+   "title": "The Coats - Home For The Holidays",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-coats-home-for-the-holidays-tulalip-washington-12-17-2026/event/0F00654982A53932",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T16:51:36.991Z",
+    "from": 37.4
+   }
+  },
+  {
+   "venue": "El Sid",
+   "title": "Karaoke Night at El Sid",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.lateshifteverett.com/eventscalendar/9z35nk7kwt4rews-4mtkc-pgxcz-btfst-w5epk-wlbr3-dwwhy-f8adt-yzbb9-k3mp7-e6c3c-kbgdt-bbnc6-frnfn-2t67d-mspe6-f5ssj-zrwya-8lp9f-tsgze-gn2rt-96e6x-9lccg-3tkeh-ty9lh-hhj3y-jgm6a",
+   "type": "bar"
   }
  ]
 }
