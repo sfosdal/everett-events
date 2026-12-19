@@ -7028,6 +7028,120 @@
    "time": "20:00:00",
    "url": "https://www.lateshifteverett.com/eventscalendar/9z35nk7kwt4rews-4mtkc-pgxcz-btfst-w5epk-wlbr3-dwwhy-f8adt-yzbb9-k3mp7-e6c3c-kbgdt-bbnc6-frnfn-2t67d-mspe6-f5ssj-zrwya-8lp9f-tsgze-gn2rt-96e6x-9lccg-3tkeh-ty9lh-hhj3y-jgm6a",
    "type": "bar"
+  },
+  {
+   "venue": "The Muse Whiskey & Coffee",
+   "title": "Shut Up and Write!",
+   "date": "2026-12-18",
+   "time": "10:00",
+   "url": "https://www.meetup.com/shutupandwritesnohomishcounty/events/305349093/",
+   "end": "11:30",
+   "type": "bar"
+  },
+  {
+   "venue": "Port of Everett",
+   "title": "Holiday Hooves: 12 Days of Reindeer",
+   "date": "2026-12-18",
+   "time": "13:00:00",
+   "url": "https://www.portofeverett.com/calendar.php"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Teen Friday Hangout (Mukilteo)",
+   "date": "2026-12-18",
+   "time": "13:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a5ff17b7d824676437cb8d1"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Beaded Snowflakes (Main Library)",
+   "date": "2026-12-18",
+   "time": "14:00:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8288"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "LEGO® in the Library (Mill Creek)",
+   "date": "2026-12-18",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/69ebfcd2fca21471b7f041a2"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Teen Time - Felt Cord Organizers (Edmonds)",
+   "date": "2026-12-18",
+   "time": "15:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ae0f185fee2d21deb261a98"
+  },
+  {
+   "venue": "Everett Public Library",
+   "title": "Lego® Engineers (Evergreen Branch)",
+   "date": "2026-12-18",
+   "time": "15:30:00",
+   "url": "https://www.epls.org/Calendar.aspx?EID=8274"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Fun Friday (Marysville)",
+   "date": "2026-12-18",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6ad663f3295d793e2d17e540"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Fantastic Fridays (Snohomish)",
+   "date": "2026-12-18",
+   "time": "15:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6aac43f1f9ed2e00385177d3"
+  },
+  {
+   "venue": "City of Marysville",
+   "title": "Blitzen Family BINGO 4 p.m.",
+   "date": "2026-12-18",
+   "time": "16:00:00",
+   "url": "https://www.marysvillewa.gov/Calendar.aspx?EID=3033"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Sensory Bin Fun Time – Juego Sensorial (Mariner)",
+   "date": "2026-12-18",
+   "time": "16:00:00",
+   "url": "https://sno-isle.bibliocommons.com/events/69f50d1cfb87a3c2e2ad36e0"
+  },
+  {
+   "venue": "City of Marysville",
+   "title": "Blitzen Family BINGO 6 p.m.",
+   "date": "2026-12-18",
+   "time": "18:00:00",
+   "url": "https://www.marysvillewa.gov/Calendar.aspx?EID=3034"
+  },
+  {
+   "venue": "City of Snohomish",
+   "title": "World Meditation Day: Breathe, Sing, and Connect",
+   "date": "2026-12-18",
+   "time": "18:00:00",
+   "url": "https://www.snohomishwa.gov/m/calendar/event/detail/5334"
+  },
+  {
+   "venue": "Sno-Isle Libraries",
+   "title": "Teen Game Night with Mill Creek Pride (Mill Creek)",
+   "date": "2026-12-18",
+   "time": "18:30:00",
+   "url": "https://sno-isle.bibliocommons.com/events/6a99bf2260ccaf01c0232a40"
+  },
+  {
+   "venue": "Angel of the Winds Arena",
+   "title": "Everett Silvertips vs. Prince George Cougars",
+   "date": "2026-12-18",
+   "time": "19:05:00",
+   "url": "https://www.ticketmaster.com/everett-silvertips-vs-prince-george-cougars-everett-washington-12-18-2026/event/0F0064F6A4E6B43B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T08:06:16.654Z",
+    "from": 33.13
+   }
   }
  ]
 }
