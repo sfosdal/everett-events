@@ -7234,6 +7234,28 @@
    "time": "20:00:00",
    "url": "https://www.lateshifteverett.com/eventscalendar/country-night-at-the-ten-01",
    "type": "concert"
+  },
+  {
+   "venue": "Port of Everett",
+   "title": "Holiday Hooves: 12 Days of Reindeer",
+   "date": "2026-12-20",
+   "time": "12:00:00",
+   "url": "https://www.portofeverett.com/calendar.php"
+  },
+  {
+   "venue": "Schack Art Center",
+   "title": "Make It Now: Ornaments",
+   "date": "2026-12-20",
+   "time": "12:00:00",
+   "url": "https://www.schack.org/classes-workshops-events/md7ezz6sy5mwjlrh4cfcy74wsxydd8"
+  },
+  {
+   "venue": "Scuttlebutt Brewing",
+   "title": "Closing Early For Private Event",
+   "date": "2026-12-20",
+   "time": "17:00:00",
+   "url": "https://www.scuttlebuttbrewing.com/events/closed-labor-day-5fftc-jamfb-5xgw7",
+   "type": "bar"
   }
  ]
 }
